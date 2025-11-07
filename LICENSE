@@ -1,0 +1,42 @@
+
+---
+
+# 5) 5-Day Plan (mapped to assignment)
+
+This follows the PDF day-wise structure. Use this to manage commits and progress.
+
+**Day 1 — Design & setup**
+- Create repo skeleton, add Makefile, `.gitignore`, README.
+- Implement CLI skeleton: `main`, `run()` loop, `help`.
+- Commit: `Initial project skeleton`
+
+**Day 2 — Basic file operations**
+- Implement `ls`, `cd`, `pwd`, `mkdir`, `touch`.
+- Add robust path handling (relative vs absolute).
+- Commit: `Add basic navigation and file creation`
+
+**Day 3 — File manipulation**
+- Implement `cp` (recursive), `mv`, and `rm` (with `-r`).
+- Test copying directories recursively and moving files.
+- Commit: `Add copy/move/remove functionality`
+
+**Day 4 — Search & info**
+- Implement `search` (recursive) and `info` (metadata).
+- Add `chmod` for permissions (octal input).
+- Commit: `Add search and file info commands`
+
+**Day 5 — Polish & documentation**
+- Add `clear`, improve help text, edge-case handling & error messages.
+- Create README, LICENSE, sample usage tests.
+- Run test cases, fix bugs, final commit: `Finalize app and documentation`
+
+---
+
+# 6) Test cases & sample session
+
+Create a test folder and populate sample files:
+
+```bash
+mkdir -p testproj/subdir
+echo "hello" > testproj/file1.txt
+echo "todo" > testproj/subdir/file2.txt
